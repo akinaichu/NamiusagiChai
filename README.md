@@ -1,2 +1,2 @@
-# AmaayaNan
-天綺なん歌枠まとめ
+# NamiusagiChai
+波兎ちゃい歌枠まとめ
